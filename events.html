@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Main CSS n JS File -->
+    <link href="./css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/event.css">
+    <script src="./script/event.js"></script>
+
+    <!-- Bootstrap CSS File -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg p-4  navbar-light bg-light shadow-sm bg-opacity-75 fixed-top">
+        <div class="container">
+            <a class="navbar-brandn fw-bold" href="index.html">Manuski Welfare Association</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./aboutus.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./service.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./events.html">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-success ms-lg-3" href="./donate.html">Donate</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero__content container">
+            <h1 class="hero__title">Our Events & Impact</h1>
+            <p class="hero__subtitle">Discover how we're transforming communities through meaningful initiatives and
+                sustainable development programs</p>
+            <div class="hero__stats">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="8">0</div>
+                    <div class="stat-label">Total Events</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="58030">0</div>
+                    <div class="stat-label">Lives Impacted</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="190000">₹0</div>
+                    <div class="stat-label">Funds Raised</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="2200">0</div>
+                    <div class="stat-label">Volunteers</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filters">
+        <div class="container">
+            <h2 class="filters__title">Explore Our Impact</h2>
+            <div class="filters__buttons">
+                <button class="filter-btn active" data-category="all">All Events</button>
+                <button class="filter-btn" data-category="community-outreach">Community Outreach</button>
+                <button class="filter-btn" data-category="fundraising">Fundraising</button>
+                <button class="filter-btn" data-category="awareness-campaign">Awareness Campaign</button>
+                <button class="filter-btn" data-category="education-program">Education Program</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Timeline -->
+    <section class="events-timeline">
+        <div class="container">
+            <div class="timeline">
+                <div class="timeline-line"></div>
+
+                <!-- Event Cards will be populated by JavaScript -->
+                <div id="events-container" class="events-container">
+                    <!-- Events will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter__content">
+                <h2 class="newsletter__title">Stay Updated</h2>
+                <p class="newsletter__subtitle">Get the latest updates on our events and impact stories</p>
+                <form class="newsletter__form">
+                    <input type="email" class="newsletter__input" placeholder="Enter your email address" required>
+                    <button type="submit" class="newsletter__button">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" class="scroll-to-top" aria-label="Scroll to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Loading Animation -->
+    <div id="loading" class="loading">
+        <div class="loading__spinner"></div>
+        <p>Loading events...</p>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container text-md-left">
+            <div class="row text-md-left">
+
+                <!-- Company Info -->
+                <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Manuski Welfare Association</h5>
+                    <p>We are a non-profit organization dedicated to creating positive change in society. Our mission is
+                        to empower communities, support underprivileged individuals, and promote sustainable development
+                        through education, healthcare, and social
+                        initiatives. Join us in building a better future for all.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Quick Links</h5>
+                    <p><a href="#" class="text-white" style="text-decoration: none;">Home</a></p>
+                    <p><a href="#" class="text-white" style="text-decoration: none;">About Us</a></p>
+                    <p><a href="#" class="text-white" style="text-decoration: none;">Services</a></p>
+                    <p><a href="#" class="text-white" style="text-decoration: none;">Contact</a></p>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+                    <p><i class="fas fa-home mr-3"></i> Pune, Maharashtra, India</p>
+                    <p><i class="fas fa-envelope mr-3"></i> info@yourcompany.com</p>
+                    <p><i class="fas fa-phone mr-3"></i> +91 9876543210</p>
+                </div>
+
+                <!-- Social Media -->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Follow Us</h5>
+                    <a href="#" class="text-white me-4"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-4"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" class="text-white me-4"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="text-white me-4"><i class="bi bi-instagram"></i></a>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <hr class="mb-4">
+            <div class="row align-items-center">
+                <div class="col-md-7 col-lg-8">
+                    <p class="text-center text-md-left">© 2025 Manuski Welfare Association. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-5 col-lg-4">
+                    <p class="text-center text-md-right">Designed by <a href="#" class="text-warning"
+                            style="text-decoration: none;">Ashish Mankar</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+</body>
+
+</html>

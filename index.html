@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuski Association</title>
+
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Main CSS n JS File -->
+    <link href="./css/style.css" rel="stylesheet">
+    <link href="./css/index.css" rel="stylesheet">
+    <script src="./script/script.js"></script>
+    <script src="./script/index.js"></script>
+
+
+    <!-- Bootstrap CSS File -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+        integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+        crossorigin="anonymous"></script>
+
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg p-4  navbar-light bg-light shadow-sm bg-opacity-75 fixed-top">
+        <div class="container">
+            <a class="navbar-brandn fw-bold" href="index.html">Manuski Welfare Association</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./aboutus.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./service.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./events.html">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-success ms-lg-3" href="./donate.html">Donate</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero__content container">
+            <div class="hero__text">
+                <h1 class="hero__title-hindi">सेवा से समाज का विकास</h1>
+                <h2 class="hero__title-english">Empowering Lives. Creating Hope.</h2>
+                <p class="hero__subtitle-hindi">भारत के ग्रामीण समुदायों का उत्थान</p>
+                <p class="hero__subtitle-english">Upliftment of rural communities of India</p>
+                <div class="hero__buttons">
+                    <a href="donate.html" class="btn btn--primary btn--lg">दान करें | Donate Now</a>
+                    <a href="service.html" class="btn btn--outline btn--lg">हमारा कार्य देखें | See Our Work</a>
+                </div>
+
+            </div>
+        </div>
+        <div class="hero__pattern"></div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about__content">
+                <div class="about__text">
+                    <h2 class="section__title">
+                        <span class="title__hindi">हमारे बारे में</span>
+                        <span class="title__english">About Us</span>
+                    </h2>
+                    <p class="about__description">
+                        Seva Foundation has been working tirelessly for over a decade to uplift rural Indian communities
+                        through education, healthcare, women empowerment, and environmental conservation. हमारा मिशन
+                        भारत के हर गांव में शिक्षा, स्वास्थ्य और समृद्धि लाना है।
+                    </p>
+                    <div class="about__stats">
+                        <div class="stat">
+                            <span class="stat__number">10+</span>
+                            <span class="stat__label">वर्षों का अनुभव</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number">150+</span>
+                            <span class="stat__label">गांव सेवित</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number">25,000+</span>
+                            <span class="stat__label">जीवन प्रभावित</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about__images">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1750061962/pplx_project_search_images/0580efe0b73bf3d99e39b56221cde9e328736664.jpg"
+                        alt="Indian women group meeting" class="about__image about__image--large">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1754326889/pplx_project_search_images/481f5c15088f63c3eaa5d8dd1025f610d8523cc3.jpg"
+                        alt="Cultural program" class="about__image about__image--small">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section class="gallery section" id="work">
+        <div class="container">
+            <h2 class="section__title">
+                <span class="title__hindi">हमारा कार्य</span>
+                <span class="title__english">Our Work</span>
+            </h2>
+            <div class="gallery__grid">
+                <div class="gallery__item gallery__item--large">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1751960483/pplx_project_search_images/9506b9dbbe84effdacc56d0ff643107b04a428e2.jpg"
+                        alt="Rural Education" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <h3 class="gallery__title">ग्रामीण शिक्षा</h3>
+                        <p class="gallery__description">Teaching children in village schools</p>
+                    </div>
+                </div>
+
+                <div class="gallery__item gallery__item--medium">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1752312110/pplx_project_search_images/a7b16b9e4bcbf6b81ea00a62cea7f0eeb695960d.jpg"
+                        alt="Health Camps" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <h3 class="gallery__title">स्वास्थ्य शिविर</h3>
+                        <p class="gallery__description">Free medical checkups in rural areas</p>
+                    </div>
+                </div>
+
+                <div class="gallery__item gallery__item--medium">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1754326889/pplx_project_search_images/9467ff42a95a8c8608b9b6666b75f341cbf9c205.jpg"
+                        alt="Tree Plantation" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <h3 class="gallery__title">वृक्षारोपण</h3>
+                        <p class="gallery__description">Environmental conservation initiatives</p>
+                    </div>
+                </div>
+
+                <div class="gallery__item gallery__item--small">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1750654243/pplx_project_search_images/ab6123a31d8a1bbf07ac4a782534871007f06f84.jpg"
+                        alt="Teaching Volunteers" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <h3 class="gallery__title">स्वयंसेवक गतिविधियाँ</h3>
+                        <p class="gallery__description">Community engagement and support</p>
+                    </div>
+                </div>
+
+                <div class="gallery__item gallery__item--small">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1753070579/pplx_project_search_images/4b4ee8ec0590b47bab7ebfafa26e171cab2ee914.jpg"
+                        alt="Water Projects" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <h3 class="gallery__title">जल परियोजना</h3>
+                        <p class="gallery__description">Clean water access for villages</p>
+                    </div>
+                </div>
+
+                <div class="gallery__item gallery__item--large">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1748564670/pplx_project_search_images/fb0ef6a0db884122ae96d2a83f3cd651d54f2c23.jpg"
+                        alt="Women Empowerment" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <h3 class="gallery__title">महिला सशक्तिकरण</h3>
+                        <p class="gallery__description">Self-help group meetings and skill training</p>
+                    </div>
+                </div>
+
+                <div class="gallery__item gallery__item--medium">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1749865842/pplx_project_search_images/ccfebb7375adfb53e887d92a8a3282245b1898f9.jpg"
+                        alt="Community Volunteer Work" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <h3 class="gallery__title">सामुदायिक कार्य</h3>
+                        <p class="gallery__description">Community development work</p>
+                    </div>
+                </div>
+
+                <div class="gallery__item gallery__item--small">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1754326910/pplx_project_search_images/81eb542b54988a0a519c2bcdf1127ce469e7bfce.jpg"
+                        alt="Construction Work" class="gallery__image">
+                    <div class="gallery__overlay">
+                        <h3 class="gallery__title">ग्रामीण विकास</h3>
+                        <p class="gallery__description">Infrastructure and community building</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How We Work Section -->
+    <section class="work-process section">
+        <div class="container">
+            <h2 class="section__title">
+                <span class="title__hindi">हमारी कार्यप्रणाली</span>
+                <span class="title__english">Our Work Process</span>
+            </h2>
+            <div class="work-process__steps">
+                <div class="work-step">
+                    <div class="work-step__icon">🤝</div>
+                    <h3 class="work-step__title">दान</h3>
+                    <p class="work-step__description">समुदायिक सहयोग से हमारा मिशन</p>
+                </div>
+                <div class="work-step__arrow">→</div>
+                <div class="work-step">
+                    <div class="work-step__icon">📋</div>
+                    <h3 class="work-step__title">योजना</h3>
+                    <p class="work-step__description">अधिकतम प्रभाव के लिए रणनीतिक योजना</p>
+                </div>
+                <div class="work-step__arrow">→</div>
+                <div class="work-step">
+                    <div class="work-step__icon">🌱</div>
+                    <h3 class="work-step__title">क्षेत्रीय कार्य</h3>
+                    <p class="work-step__description">समुदायों में प्रत्यक्ष कार्य</p>
+                </div>
+                <div class="work-step__arrow">→</div>
+                <div class="work-step">
+                    <div class="work-step__icon">📄</div>
+                    <h3 class="work-step__title">रिपोर्ट</h3>
+                    <p class="work-step__description">हमारे कार्य में पारदर्शिता</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="carousel-section">
+        <div class="carousel">
+            <div class="carousel__track-container">
+                <ul class="carousel__track">
+                    <li class="carousel__slide current-slide">
+                        <div class="carousel__content">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1749679465/pplx_project_search_images/b27e90b3674425137bd126f73ed9c6502b51ede1.jpg"
+                                alt="Rural Education" class="carousel__image">
+                            <div class="carousel__overlay">
+                                <h3 class="carousel__title">ग्रामीण शिक्षा</h3>
+                                <p class="carousel__description">Bringing quality education to every village child</p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="carousel__slide">
+                        <div class="carousel__content">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1750764106/pplx_project_search_images/272172adbcfa2e0a706592178b9a38231887599b.jpg"
+                                alt="Healthcare Services" class="carousel__image">
+                            <div class="carousel__overlay">
+                                <h3 class="carousel__title">स्वास्थ्य सेवा</h3>
+                                <p class="carousel__description">Free medical camps in remote areas</p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="carousel__slide">
+                        <div class="carousel__content">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1748953125/pplx_project_search_images/d62bef88f2d676f51aebf56a6ae6d27e5f70d964.jpg"
+                                alt="Women Empowerment" class="carousel__image">
+                            <div class="carousel__overlay">
+                                <h3 class="carousel__title">महिला सशक्तिकरण</h3>
+                                <p class="carousel__description">Skills training and self-help groups</p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="carousel__slide">
+                        <div class="carousel__content">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1748953125/pplx_project_search_images/d62bef88f2d676f51aebf56a6ae6d27e5f70d964.jpg"
+                                alt="Environmental Conservation" class="carousel__image">
+                            <div class="carousel__overlay">
+                                <h3 class="carousel__title">पर्यावरण संरक्षण</h3>
+                                <p class="carousel__description">Tree planting and sustainability initiatives</p>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="carousel__nav" aria-label="Carousel Navigation">
+                <button class="carousel__indicator current-slide-indicator" data-slide="0"
+                    aria-label="Slide 1"></button>
+                <button class="carousel__indicator" data-slide="1" aria-label="Slide 2"></button>
+                <button class="carousel__indicator" data-slide="2" aria-label="Slide 3"></button>
+                <button class="carousel__indicator" data-slide="3" aria-label="Slide 4"></button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://pplx-res.cloudinary.com/image/upload/v1748953125/pplx_project_search_images/d62bef88f2d676f51aebf56a6ae6d27e5f70d964.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://pplx-res.cloudinary.com/image/upload/v1749679465/pplx_project_search_images/b27e90b3674425137bd126f73ed9c6502b51ede1.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://pplx-res.cloudinary.com/image/upload/v1750764106/pplx_project_search_images/272172adbcfa2e0a706592178b9a38231887599b.jpg" class="d-block w-100" alt="...">
+            </div>
+        </div>
+    </div> -->
+
+
+
+    <!-- Programs Section -->
+    <section class="programs section" id="programs">
+        <div class="container">
+            <h2 class="section__title">
+                <span class="title__hindi">हमारे कार्यक्रम</span>
+                <span class="title__english">Our Programs</span>
+            </h2>
+            <div class="programs__grid">
+                <div class="program__card">
+                    <div class="program__icon">📚</div>
+                    <h3 class="program__title">
+                        <span class="program__title-hindi">शिक्षा</span>
+                        <span class="program__title-english">Education</span>
+                    </h3>
+                    <p class="program__description">School support and literacy programs</p>
+                </div>
+                <div class="program__card">
+                    <div class="program__icon">🏥</div>
+                    <h3 class="program__title">
+                        <span class="program__title-hindi">स्वास्थ्य</span>
+                        <span class="program__title-english">Healthcare</span>
+                    </h3>
+                    <p class="program__description">Medical camps and health awareness</p>
+                </div>
+                <div class="program__card">
+                    <div class="program__icon">👩‍🏫</div>
+                    <h3 class="program__title">
+                        <span class="program__title-hindi">महिला सशक्तिकरण</span>
+                        <span class="program__title-english">Women Empowerment</span>
+                    </h3>
+                    <p class="program__description">Skill development and microfinance</p>
+                </div>
+                <div class="program__card">
+                    <div class="program__icon">🌳</div>
+                    <h3 class="program__title">
+                        <span class="program__title-hindi">पर्यावरण</span>
+                        <span class="program__title-english">Environment</span>
+                    </h3>
+                    <p class="program__description">Tree plantation and conservation</p>
+                </div>
+                <div class="program__card">
+                    <div class="program__icon">🏘️</div>
+                    <h3 class="program__title">
+                        <span class="program__title-hindi">ग्रामीण विकास</span>
+                        <span class="program__title-english">Rural Development</span>
+                    </h3>
+                    <p class="program__description">Infrastructure and community building</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section">
+        <div class="container">
+            <h2 class="section__title">
+                <span class="title__hindi">समुदाय की आवाज़</span>
+                <span class="title__english">Voice of the Community</span>
+            </h2>
+            <div class="testimonials__grid">
+                <div class="testimonial">
+                    <div class="testimonial__quote">
+                        "इस संस्था ने मेरी बेटी की शिक्षा में मदद की। आज वह डॉक्टर बनने का सपना देख रही है।"
+                        <span class="testimonial__quote-english">"This organization helped my daughter's education.
+                            Today she dreams of becoming a doctor."</span>
+                    </div>
+                    <div class="testimonial__author">
+                        <div class="testimonial__avatar">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1753187278/pplx_project_search_images/58af6d7bb701dfa8b07f765dbbe74f2b1ab685e7.jpg"
+                                alt="Priya Devi" class="testimonial__image">
+                        </div>
+                        <div class="testimonial__info">
+                            <div class="testimonial__name">श्रीमती प्रिया देवी</div>
+                            <div class="testimonial__role">ग्राम निवासी - Village Resident</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial__quote">
+                        "सेवा फाउंडेशन के साथ काम करना मेरे जीवन का सबसे बड़ा पुरस्कार है।"
+                        <span class="testimonial__quote-english">"Working with Seva Foundation has been the greatest
+                            reward of my life."</span>
+                    </div>
+                    <div class="testimonial__author">
+                        <div class="testimonial__avatar">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1749840053/pplx_project_search_images/f18560a5eeebdfbcc4ae72a7987dab59bfae63b8.jpg"
+                                alt="Rahul Sharma" class="testimonial__image">
+                        </div>
+                        <div class="testimonial__info">
+                            <div class="testimonial__name">राहुल शर्मा</div>
+                            <div class="testimonial__role">स्वयंसेवक - Volunteer</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta__content">
+                <h2 class="cta__title">
+                    <span class="cta__title-hindi">आज ही जुड़ें</span>
+                    <span class="cta__title-english">Join Today</span>
+                </h2>
+                <p class="cta__subtitle">
+                    <span class="cta__subtitle-hindi">भारत के विकास में योगदान दें</span>
+                    <span class="cta__subtitle-english">Contribute to India's development</span>
+                </p>
+                <div class="cta__buttons">
+                    <a href="service.html" class="btn btn--primary btn--lg">स्वयंसेवक बनें | Volunteer</a>
+                    <a href="donate.html" class="btn btn--outline btn--lg">दान करें | Donate Now</a>
+                </div>
+
+            </div>
+        </div>
+        <div class="cta__pattern"></div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class=" bg-dark text-white pt-5 pb-4">
+        <div class="container text-md-left">
+            <div class="row text-md-left">
+
+                <!-- Company Info -->
+                <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Manuski
+                        Welfare Association</h5>
+                    <p>We are a non-profit organization dedicated to creating positive change in
+                        society. Our mission is
+                        to empower communities, support underprivileged individuals, and promote
+                        sustainable development
+                        through education, healthcare, and social initiatives. Join us in
+                        building a better future for
+                        all.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Quick Links
+                    </h5>
+                    <p><a href="#" class="text-white" style="text-decoration: none;">Home</a>
+                    </p>
+                    <p><a href="#" class="text-white" style="text-decoration: none;">About
+                            Us</a></p>
+                    <p><a href="#" class="text-white no-underline">Services</a></p>
+                    <p><a href="#" class="text-white" style="text-decoration: none;">Contact</a>
+                    </p>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+                    <p><i class="fas fa-home mr-3"></i> Pune, Maharashtra, India</p>
+                    <p><i class="fas fa-envelope mr-3"></i> info@yourcompany.com</p>
+                    <p><i class="fas fa-phone mr-3"></i> +91 9876543210</p>
+                </div>
+
+                <!-- Social Media -->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Follow Us</h5>
+                    <a href="#" class="text-white me-4"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-4"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" class="text-white me-4"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="text-white me-4"><i class="bi bi-instagram"></i></a>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <hr class="mb-4">
+            <div class="row align-items-center">
+                <div class="col-md-7 col-lg-8">
+                    <p class="text-center text-md-left">© 2025 Manuski Welfare Association. All
+                        Rights Reserved.</p>
+                </div>
+                <div class="col-md-5 col-lg-4">
+                    <p class="text-center text-md-right">Designed by <a href="#" class="text-warning"
+                            style="text-decoration: none;">Ashish
+                            Mankar</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+</body>
+
+</html>
